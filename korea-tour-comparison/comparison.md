@@ -27,6 +27,7 @@ The full 9-way comparison, with every row (hidden costs, hotels, meals, sightsee
 | Departure | 4 Apr 2027 | 5–7 Apr 2027 | 16 Mar 2027 | 16 Mar 2027 | 26 Mar 2027 | 13 Mar 2027 | 11 Nov 2026 (passed) | 17/18 Mar 2027 | 23/24/30 Mar or 3 Apr 2027 |
 | Days / nights | 7D/5N | 7D/5N | 7D/5N | 8D/6N | 7D/5N | 7D/5N | 5D/3N | 8D/6N | 7D/4N |
 | Airline | Singapore | Singapore | Singapore | Singapore | Singapore | Trinity (low-cost, direct) | Trinity (low-cost, direct) | Malaysia Airlines (via KL) | Malaysia Airlines (via KL) |
+| **Transit time (out + back)** | 4h10m (SIN) | 4h15m (SIN) | 2h55m (SIN) | 4h15m (SIN) | 4h30m (SIN) | **none, direct** | **none, direct** | 10h15m (KUL) | 8h20m (KUL) |
 | Hotels | 3★, unnamed | unnamed | 3★, named | named, city centre | **4★**, named | 3★, Seoul/Gyeonggi/Incheon | 3★, outside Seoul | 3★, unnamed, 4 changes | 3★, unnamed, tatami possible |
 | Meals included | 12 | 10 | 8 | **14** | 11 | 10 | 3 | 7 | 5 |
 | All-in price | 26.95M | 28.58M | 19.52M | 25.65M | 28.95M | **15.66M** | 11.30M | 32.88M | 28.79M |
@@ -34,6 +35,12 @@ The full 9-way comparison, with every row (hidden costs, hotels, meals, sightsee
 | **True trip cost** | **28.15M** | **29.98M** | **22.02M** | **28.23M** | **30.33M** | **18.26M** | **13.33M** | **36.23M** | **31.44M** |
 | Sights & experiences | 18 | 15 | 9 | 19 | 18 | 13 | 13 | 13 | 9 |
 | Compulsory shops | 5 | 6 | 5 | 4 | 4 | 5 (USD 200 fine) | 4 | **none** | **none** |
+
+**Transit time** is the time waiting at the connecting airport between flights, outbound plus return; the per-leg breakdown is on the workbook's *Days & Flights* sheet.
+- **Least waiting:** Golden Rama Korea and Rotama fly direct to Incheon, so there's no transit.
+- **Singapore Airlines tours:** a short stop in Singapore each way, about 2–2.5 h out and 1.75–2 h back. Obaja has the shortest (2 h 55 m in total), but its 1 h outbound connection is tight.
+- **Golden Rama Japan Golden Route:** the longest, at **10 h 15 m** in Kuala Lumpur, including an **8 h 15 m** wait on the way out (15:20–23:35).
+- **Golden Rama Japan Shirakawago:** **8 h 20 m** in Kuala Lumpur, including an overnight 4 h 30 m stop on the way home (04:30–09:00).
 
 ### Golden Rama Korea: Super Sale Nami Island + Eunpyong Hanok & Starfield (13 Mar 2027)
 - **Price:** Rp 11,388,000 + Rp 3.2M airport tax + 1.1% PPN, with the group visa and insurance included. Tipping isn't stated; the workbook estimates Rp 950k. That gives **≈ Rp 15.7M all-in and ≈ Rp 18.3M true cost**, the **cheapest 7-day Korea tour** by about Rp 3.8M versus Obaja.

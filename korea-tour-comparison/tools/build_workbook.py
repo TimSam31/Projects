@@ -3,6 +3,7 @@
 Run:  python3 tools/build_workbook.py
 Then recalculate formulas (e.g. LibreOffice) before reading cached values.
 """
+from datetime import time
 from pathlib import Path
 
 from openpyxl import Workbook
@@ -48,6 +49,8 @@ IDR_INCL = '"Rp "#,##0;-"Rp "#,##0;"Included"'
 IDR_M = '"Rp "0.00,,"M"'
 PCT = '0.0%'
 PCT_INCL = '0.0%;-0.0%;"Included"'
+DUR = '[h]"h "mm"m"'
+HHMM = 'hh:mm'
 
 wb = Workbook()
 
@@ -371,9 +374,50 @@ flight_rows = [
                        "~8 h layover in Kuala Lumpur outbound", "05:50 arrival; overnight flight home with a KL stop"]),
 ]
 for lab, vals in flight_rows:
-    row_(ws, r, lab, vals, height=44 if any("\n" in v or len(v) > 30 for v in vals) else 24)
+    row_(ws, r, lab, vals, height=62 if any("\n" in v for v in vals) else 44 if any(len(v) > 30 for v in vals) else 24)
     D[lab] = r
     r += 1
+section(ws, r, "Transit (layover) time in another country"); r += 1
+row_(ws, r, "Transit airport", ["Singapore (SIN)"] * 5 + ["None: direct flights", "None: direct flights", "Kuala Lumpur (KUL)", "Kuala Lumpur (KUL)"], height=32)
+D["Transit airport"] = r; r += 1
+T_IN = {  # (outbound: land at hub, next flight leaves) , (return: land at hub, next flight leaves) — local hub time, from the flight rows above
+    "B": ((22, 5), (0, 20), (14, 20), (16, 15)),
+    "C": ((20, 55), (23, 15), (16, 35), (18, 30)),
+    "D": ((22, 5), (23, 5), (14, 20), (16, 15)),
+    "E": ((20, 55), (23, 25), (14, 25), (16, 10)),
+    "F": ((20, 55), (23, 30), (14, 20), (16, 15)),
+    "I": ((15, 20), (23, 35), (15, 55), (17, 55)),
+    "J": ((18, 50), (22, 40), (4, 30), (9, 0)),
+}
+
+
+def tval(c, k):
+    return time(*T_IN[c][k]) if c in T_IN else None
+
+
+for lab, k in [("Outbound: land at transit airport", 0), ("Outbound: next flight departs", 1),
+               ("Return: land at transit airport", 2), ("Return: next flight departs", 3)]:
+    row_(ws, r, lab, [tval(c, k) for c in COLS], HHMM, zebra=True)
+    for c in COLS:
+        if c in T_IN:
+            ws[f"{c}{r}"].font = f(11, False, INPUT)
+    D[lab] = r
+    r += 1
+lay = '=IF({c}{a}="",0,MOD({c}{b}-{c}{a},1))'
+row_(ws, r, "Outbound layover", [lay.format(c=c, a=D["Outbound: land at transit airport"], b=D["Outbound: next flight departs"]) for c in COLS],
+     DUR + ';;"Direct"', label_note="Next flight's departure minus landing time at the transit airport (MOD handles layovers past midnight).")
+D["lay_out"] = r; r += 1
+row_(ws, r, "Return layover", [lay.format(c=c, a=D["Return: land at transit airport"], b=D["Return: next flight departs"]) for c in COLS],
+     DUR + ';;"Direct"')
+D["lay_ret"] = r; r += 1
+row_(ws, r, "TOTAL TRANSIT TIME (both ways)", [f"={c}{D['lay_out']}+{c}{D['lay_ret']}" for c in COLS], DUR + ';;"None (direct)"',
+     bold=True, size=12, height=26,
+     notes=[None] * 3 + [None] * 3 + [None, "Includes an 8 h 15 m wait in Kuala Lumpur on the way out", "Return layover is overnight in Kuala Lumpur (04:30–09:00)"])
+D["transit"] = r
+rowscale(ws, r)
+r += 1
+row_(ws, r, "Transit rank (1 = least waiting)", [f'=COUNTIF($B${D["transit"]}:${LAST}${D["transit"]},"<"&({c}{D["transit"]}-0.0001))+1' for c in COLS], "0")
+D["transit_rank"] = r; r += 1
 section(ws, r, "Season"); r += 1
 row_(ws, r, "Typical season at travel time",
      ["Cherry blossom: Seoul Yeouido near peak; Busan may be fading",
@@ -953,6 +997,9 @@ row_(ws, r, "Places", ["Busan · Jeonju · Seoul", "Busan · Jinhae · Nami · S
                        "Osaka · Kyoto · Gifu · Shirakawago · Takayama · Matsumoto · Tokyo"], height=44); r += 1
 row_(ws, r, "Airline", [f"='Days & Flights'!{c}{D['Airline']}" for c in COLS], height=32); r += 1
 row_(ws, r, "Routing", [f"='Days & Flights'!{c}{D['Routing']}" for c in COLS], height=48); r += 1
+row_(ws, r, "Transit time (out + back)", [f"='Days & Flights'!{c}{D['transit']}" for c in COLS], DUR + ';;"None (direct)"', bold=True)
+rowscale(ws, r); r += 1
+row_(ws, r, "Transit airport", [f"='Days & Flights'!{c}{D['Transit airport']}" for c in COLS], height=32); r += 1
 row_(ws, r, "Season", [f"='Days & Flights'!{c}{D['Season']}" for c in COLS], height=86); r += 1
 
 section(ws, r, "Money"); r += 1
@@ -996,6 +1043,7 @@ picks = [
     ("Jinhae / Busan cherry blossom", "Wita (28 Mar, best timing)"),
     ("Seoul cherry blossom, lower price", "Aviatour (Yeouido, 9 Apr)"),
     ("Most relaxed flight home", "Golden Rama Korea (15:20, direct) · Bayu Buana (11:05)"),
+    ("Least time in transit", "Golden Rama Korea & Rotama (direct) · Obaja (2 h 55 m) · others via Singapore ~4–4.5 h · Japan via Kuala Lumpur 8–10 h"),
     ("Japan: cherry blossom & cheaper", "Golden Rama JP Shirakawago (30 Mar or 03 Apr departure): Kyoto, Shirakawago, Takayama, Tokyo; but only 4 hotel nights and 5 meals"),
     ("Japan: more nights & Mt Fuji", "Golden Rama JP Golden Route: 6 nights, Mt Fuji 5th Station, kimono, Shinkansen; highest price, mid-March (early for blossoms)"),
     ("Overall without cherry blossom", "Panorama"),
