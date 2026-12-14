@@ -61,11 +61,13 @@ Pagi ini Anda akan diantar menuju bandara untuk penerbangan kembali menuju *Jaka
 
 **Handwritten notes:**
 
-> ~~IDR 33.988.000 /pax~~ → **IDR 32.188.000** (circled) · "tip: 2USD + 500 yen" *(reading uncertain)*
+> ~~IDR 33.988.000 /pax~~ → **IDR 32.188.000** (circled) · "tip: 2USD + 500 yen"
+>
+> *The tip note means **JPY 500 + USD 2 per person per day**: Golden Rama's Japan Shirakawago brochure ([goldenrama-japan-shirakawago.md](goldenrama-japan-shirakawago.md)) states exactly that rate.*
 >
 > *Check: 31,888,000 + 2,100,000 regular-passport visa = 33,988,000 (the crossed-out figure). 32,188,000 is 31,888,000 + 300,000, which matches the cheaper e-passport visa-waiver route. Tipping is on top.*
 
-> Not stated on the flyer: tipping (beyond the handwritten note), baggage allowance, deposit and cancellation terms. Ask Golden Rama for the full terms.
+> Not stated on the flyer: baggage allowance, deposit and cancellation terms. Golden Rama's standard terms are printed on the Shirakawago brochure; confirm they apply.
 
 ---
 *Golden Rama Tours & Travel — "Gateway To Great Destinations" · www.goldenrama.com · @goldenramatours*

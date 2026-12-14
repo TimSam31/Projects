@@ -138,6 +138,12 @@ Panorama has the fewest forced shop stops. Bayu Buana has the most shopping over
 - **Weaknesses:** a busy, hotel-hopping pace, few included meals, and the highest price.
 - **Feels like:** the best-known Japan sampler; a different trip rather than an alternative Korea tour.
 
+### Golden Rama Japan Shirakawago: *Kyoto, the Japan Alps villages, then Tokyo* (different country; full matrix in the workbook)
+- **Visits:** Shinsaibashi, Kiyomizu-dera (UNESCO), Fushimi Inari, Shirakawago gassho-zukuri village, Takayama Old Town, Oshino Hakkai, Gotemba Premium Outlets (shopping), Asakusa Kannon Temple, Nakamise Street and Odaiba, plus a free day in Tokyo. About 9 sights; no hands-on experiences.
+- **Strengths:** Shirakawago and Takayama are rare on budget tours and very photogenic. Kyoto's two big shrines and temples are covered, there's no compulsory shopping, and the 30 Mar / 3 Apr departures match the usual cherry-blossom peak.
+- **Weaknesses:** a short trip with only 4 hotel nights, no Mt Fuji 5th Station, no kimono, Shinkansen or onsen, and few included meals.
+- **Feels like:** a scenic, culture-heavy Japan sampler, cheaper than the Golden Route but thinner on extras.
+
 ### Subjective scorecard (out of 5)
 
 | | Aviatour | Bayu Buana | Obaja | Panorama | Wita | Rotama |
@@ -150,7 +156,7 @@ Panorama has the fewest forced shop stops. Bayu Buana has the most shopping over
 | Low shopping pressure | ★★★ | ★★ | ★★ | ★★★★ | ★★★ | ★★★ |
 | Uniqueness of itinerary | ★★★ | ★★★★ | ★★ | ★★★★★ | ★★★★ | ★★★ |
 
-Scores for the two Golden Rama tours (same criteria): **Golden Rama Korea**: variety ★★★, cherry blossom ★, culture ★★★★, nature ★★★, hands-on ★★★★, low shopping ★★, uniqueness ★★★ (avg 2.9). **Golden Rama Japan**: variety ★★★★★, cherry blossom ★★★, culture ★★★★★, nature ★★★★★, hands-on ★★★★, low shopping ★★★★★, uniqueness ★★★★ (avg 4.4).
+Scores for the three Golden Rama tours (same criteria): **Golden Rama Korea**: variety ★★★, cherry blossom ★, culture ★★★★, nature ★★★, hands-on ★★★★, low shopping ★★, uniqueness ★★★ (avg 2.9). **Golden Rama Japan**: variety ★★★★★, cherry blossom ★★★, culture ★★★★★, nature ★★★★★, hands-on ★★★★, low shopping ★★★★★, uniqueness ★★★★ (avg 4.4). **Golden Rama Japan Shirakawago**: variety ★★★★, cherry blossom ★★★★, culture ★★★★★, nature ★★★★, hands-on ★, low shopping ★★★★★, uniqueness ★★★★★ (avg 4.0).
 
 **My subjective pick:**
 - **Panorama** for the most memorable, least "standard" spring trip, if cherry blossom isn't essential.

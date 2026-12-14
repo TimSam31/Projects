@@ -1,6 +1,6 @@
 # Korea Tour Packages: Comparison
 
-Eight group-tour offers from Jakarta (six Korea tours in the detailed sections below, plus two Golden Rama tours, Korea and **Japan**, summarised in §0), transcribed from the scanned brochures in [`itineraries/`](itineraries/).
+Nine group-tour offers from Jakarta (six Korea tours in the detailed sections below, plus three Golden Rama tours, one Korea and two **Japan**, summarised in §0), transcribed from the scanned brochures in [`itineraries/`](itineraries/).
 This file compares the **objective** points: price, number of days, hotels, meals and flights.
 Sightseeing is more a matter of taste, so it has its own file: **[sightseeing-comparison.md](sightseeing-comparison.md)**.
 
@@ -17,23 +17,23 @@ Sightseeing is more a matter of taste, so it has its own file: **[sightseeing-co
 
 ---
 
-## 0. All 8 packages at a glance (incl. Golden Rama Korea & Japan)
+## 0. All 9 packages at a glance (incl. the three Golden Rama tours)
 
-The full 8-way comparison, with every row (hidden costs, hotels, meals, sightseeing), is in **`korea-tour-comparison.xlsx`**. The detailed sections after this one cover the original six Korea tours.
+The full 9-way comparison, with every row (hidden costs, hotels, meals, sightseeing), is in **`korea-tour-comparison.xlsx`**. The detailed sections after this one cover the original six Korea tours.
 
-| | Aviatour | Bayu Buana | Obaja | Panorama | Wita | **Golden Rama KR** | Rotama | **Golden Rama JP** |
-|---|---|---|---|---|---|---|---|---|
-| Destination | Korea | Korea | Korea | Korea | Korea | Korea | Korea | **Japan** |
-| Departure | 4 Apr 2027 | 5–7 Apr 2027 | 16 Mar 2027 | 16 Mar 2027 | 26 Mar 2027 | 13 Mar 2027 | 11 Nov 2026 (passed) | 17/18 Mar 2027 |
-| Days / nights | 7D/5N | 7D/5N | 7D/5N | 8D/6N | 7D/5N | 7D/5N | 5D/3N | 8D/6N |
-| Airline | Singapore | Singapore | Singapore | Singapore | Singapore | Trinity (low-cost, direct) | Trinity (low-cost, direct) | Malaysia Airlines (via KL) |
-| Hotels | 3★, unnamed | unnamed | 3★, named | named, city centre | **4★**, named | 3★, Seoul/Gyeonggi/Incheon | 3★, outside Seoul | 3★, unnamed, 4 changes |
-| Meals included | 12 | 10 | 8 | **14** | 11 | 10 | 3 | 7 |
-| All-in price | 26.95M | 28.58M | 19.52M | 25.65M | 28.95M | **15.66M** | 11.30M | 33.19M |
-| Hidden costs (est.) | 1.20M | 1.40M | 2.50M | 2.58M | 1.38M | 2.60M | 2.03M | 3.35M |
-| **True trip cost** | **28.15M** | **29.98M** | **22.02M** | **28.23M** | **30.33M** | **18.26M** | **13.33M** | **36.54M** |
-| Sights & experiences | 18 | 15 | 9 | 19 | 18 | 13 | 13 | 13 |
-| Compulsory shops | 5 | 6 | 5 | 4 | 4 | 5 (USD 200 fine) | 4 | **none** |
+| | Aviatour | Bayu Buana | Obaja | Panorama | Wita | **Golden Rama KR** | Rotama | **Golden Rama JP Golden Route** | **Golden Rama JP Shirakawago** |
+|---|---|---|---|---|---|---|---|---|---|
+| Destination | Korea | Korea | Korea | Korea | Korea | Korea | Korea | **Japan** | **Japan** |
+| Departure | 4 Apr 2027 | 5–7 Apr 2027 | 16 Mar 2027 | 16 Mar 2027 | 26 Mar 2027 | 13 Mar 2027 | 11 Nov 2026 (passed) | 17/18 Mar 2027 | 23/24/30 Mar or 3 Apr 2027 |
+| Days / nights | 7D/5N | 7D/5N | 7D/5N | 8D/6N | 7D/5N | 7D/5N | 5D/3N | 8D/6N | 7D/4N |
+| Airline | Singapore | Singapore | Singapore | Singapore | Singapore | Trinity (low-cost, direct) | Trinity (low-cost, direct) | Malaysia Airlines (via KL) | Malaysia Airlines (via KL) |
+| Hotels | 3★, unnamed | unnamed | 3★, named | named, city centre | **4★**, named | 3★, Seoul/Gyeonggi/Incheon | 3★, outside Seoul | 3★, unnamed, 4 changes | 3★, unnamed, tatami possible |
+| Meals included | 12 | 10 | 8 | **14** | 11 | 10 | 3 | 7 | 5 |
+| All-in price | 26.95M | 28.58M | 19.52M | 25.65M | 28.95M | **15.66M** | 11.30M | 32.88M | 28.79M |
+| Hidden costs (est.) | 1.20M | 1.40M | 2.50M | 2.58M | 1.38M | 2.60M | 2.03M | 3.35M | 2.65M |
+| **True trip cost** | **28.15M** | **29.98M** | **22.02M** | **28.23M** | **30.33M** | **18.26M** | **13.33M** | **36.23M** | **31.44M** |
+| Sights & experiences | 18 | 15 | 9 | 19 | 18 | 13 | 13 | 13 | 9 |
+| Compulsory shops | 5 | 6 | 5 | 4 | 4 | 5 (USD 200 fine) | 4 | **none** | **none** |
 
 ### Golden Rama Korea: Super Sale Nami Island + Eunpyong Hanok & Starfield (13 Mar 2027)
 - **Price:** Rp 11,388,000 + Rp 3.2M airport tax + 1.1% PPN, with the group visa and insurance included. Tipping isn't stated; the workbook estimates Rp 950k. That gives **≈ Rp 15.7M all-in and ≈ Rp 18.3M true cost**, the **cheapest 7-day Korea tour** by about Rp 3.8M versus Obaja.
@@ -41,9 +41,14 @@ The full 8-way comparison, with every row (hidden costs, hotels, meals, sightsee
 - **Pluses:** Suwon Hwaseong Fortress (UNESCO), Nami Island, Eunpyeong Hanok Village, hanbok at Gyeongbok, gimbap and kimchi making, and a relaxed 15:20 flight home.
 
 ### Golden Rama Japan: Super Sale Japan Golden Route (18 Mar 2027)
-- **Price:** Rp 31,888,000 with airport tax and PPN included. The agent's handwritten quote is **Rp 32,188,000**, i.e. price + ~Rp 300k, which suggests the e-passport visa-waiver route; a regular-passport visa is Rp 2.1M. Tipping isn't stated (the agent's note reads roughly "2USD + 500 yen"; the workbook estimates Rp 1.0M). That gives **≈ Rp 33.2M all-in and ≈ Rp 36.5M true cost**, the most expensive package.
+- **Price:** Rp 31,888,000 with airport tax and PPN included. The agent's handwritten quote is **Rp 32,188,000**, i.e. price + ~Rp 300k, which suggests the e-passport visa-waiver route; a regular-passport visa is Rp 2.1M. Tipping is Golden Rama's Japan rate of **JPY 500 + USD 2 per person per day** (it matches the agent's handwritten note, and the Shirakawago brochure states it), ≈ Rp 690k for 8 days. That gives **≈ Rp 32.9M all-in and ≈ Rp 36.2M true cost**, the most expensive package.
 - **Trade-offs:** breakfast-only on most days (7 meals included, about 14 to buy). There is an ~8 h layover in Kuala Lumpur on the way out. The hotel changes 4 times. The Tokyo free day has no transport.
 - **Pluses:** the classic first-timer route: Asakusa, Shibuya, Mt Fuji 5th Station, Oshino Hakkai, Arashiyama, Fushimi Inari, Osaka, a Shinkansen ride, kimono, and an onsen night. **No compulsory shop stops.** Tokyo's cherry blossom often starts around 20–25 Mar, so an early bloom is possible.
+
+### Golden Rama Japan: Super Sale Japan Shirakawago (23/24/30 Mar or 3 Apr 2027)
+- **Price:** Rp 27,888,000 with airport tax, PPN, insurance and a 25 kg bag included. Add the visa (≈ Rp 300k with an e-passport, Rp 2.1M with a regular passport) and tipping of JPY 500 + USD 2 per day (≈ Rp 600k). That gives **≈ Rp 28.8M all-in and ≈ Rp 31.4M true cost**, about **Rp 4.8M less than the Golden Route**.
+- **Trade-offs:** only **4 hotel nights**: you land in Osaka at 05:50 on Day 2 and fly home overnight from Tokyo on Day 6. Only **5 meals** are included. There's no Mt Fuji 5th Station, kimono or Shinkansen, and a self-funded Tokyo free day. Some hotels use tatami rooms.
+- **Pluses:** the Japan Alps villages **Shirakawago** (gassho-zukuri houses) and **Takayama** old town, plus Kiyomizu-dera, Fushimi Inari, Oshino Hakkai and Asakusa. **No compulsory shop stops.** The **30 Mar and 3 Apr departures fall in the usual Kyoto and Tokyo cherry-blossom window**, the best Japan blossom timing of the two. This is also the only Golden Rama brochure with full terms: deposit min. IDR 15M + visa, full payment 14 days before, 75% charge at 30–15 days, 100% under 14 days.
 
 ---
 
